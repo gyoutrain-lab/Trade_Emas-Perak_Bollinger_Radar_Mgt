@@ -79,7 +79,7 @@ body .box,body:not([data-l=x]) .card{background:linear-gradient(180deg,#0e1528,#
 <div style="position:sticky;top:-14px;background:#070b16;padding:10px 0;display:flex;flex-wrap:wrap;gap:8px"><button type="button" id="atTutup">&#10005; Tutup, lihat chart</button><button type="button" id="atSudut">Pakai 4 perubahan sudut rim</button><button type="button" id="atReset">Kembalikan ke awal</button><button type="button" id="atPilih">Preset lebih selektif</button><button type="button" id="atSalin">Salin BELI ke JUAL</button></div>
 <p><b>&#9989; = syarat AKTIF</b> &nbsp; &#11036; = tidak dipakai. Ketuk barisnya untuk mengubah.</p>
 <div id="aturan" style="display:flex;flex-wrap:wrap;gap:18px"></div></div>
-<div id="stage"><div class="row" id="bar"><button type="button" class="ic" id="zi" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M8 11h6M11 8v6M16 16l5 5"/></svg></button><button type="button" class="ic" id="zo" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M8 11h6M16 16l5 5"/></svg></button><button type="button" class="ic" id="zr" aria-label="Ke candle terbaru" title="Ke candle terbaru"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l8 7-8 7zM18 5v14"/></svg></button><button type="button" class="ic" id="fs" aria-label="Layar penuh" title="Layar penuh"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button type="button" class="ic" id="png" aria-label="Simpan gambar" title="Simpan gambar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></button><button type="button" class="ic" id="pdf" aria-label="Cetak atau simpan PDF" title="Cetak atau simpan PDF"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg></button><button id="pola" type="button" title="Unduh arsip pola rim mekar (CSV)">Pola CSV</button><button id="hl" type="button" aria-pressed="true">Highlight: ON</button><button id="sg" type="button" aria-pressed="true">Sinyal: ON</button><span class="fo"><button type="button" data-s="frxXAUUSD">Emas</button> <button type="button" data-s="frxXAGUSD">Perak</button> <select id="tf2" aria-label="Time frame"></select> <b id="fst"></b></span></div><div class="row" id="lbbar" role="group" aria-label="Show signal labels"><span>Labels:</span><button type="button" data-v="lbWait" aria-pressed="true">WAIT</button><button type="button" data-v="lbFlop" aria-pressed="true">FLOPPY</button><button type="button" data-v="lbSell" aria-pressed="true">SELL ▼</button><button type="button" data-v="lbBuy" aria-pressed="true">BUY ▲</button><label>Modal $<input id="modal" type="number" min="1" step="1"></label><label>Risiko maks % <input id="by_maks" type="number" min="5" max="100" step="5"></label><label>Slippage <input id="by_slip" type="number" min="0" step="0.05"></label><label>Komisi $ <input id="by_kom" type="number" min="0" step="0.01"></label></div><canvas id="c" aria-label="Grafik candle dengan Bollinger Band"></canvas></div>
+<div id="stage"><div class="row" id="bar"><button type="button" class="ic" id="zi" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M8 11h6M11 8v6M16 16l5 5"/></svg></button><button type="button" class="ic" id="zo" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M8 11h6M16 16l5 5"/></svg></button><button type="button" class="ic" id="zr" aria-label="Ke candle terbaru" title="Ke candle terbaru"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l8 7-8 7zM18 5v14"/></svg></button><button type="button" class="ic" id="fs" aria-label="Layar penuh" title="Layar penuh"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button type="button" class="ic" id="png" aria-label="Simpan gambar" title="Simpan gambar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></button><button type="button" class="ic" id="pdf" aria-label="Cetak atau simpan PDF" title="Cetak atau simpan PDF"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg></button><button id="pola" type="button" title="Unduh arsip pola rim mekar (CSV)">Pola CSV</button><button id="hl" type="button" aria-pressed="true">Highlight: ON</button><button id="sg" type="button" aria-pressed="true">Sinyal: ON</button><span class="fo"><button type="button" data-s="frxXAUUSD">Emas</button> <button type="button" data-s="frxXAGUSD">Perak</button> <select id="tf2" aria-label="Time frame"></select> <b id="fst"></b></span></div><div class="row" id="lbbar" role="group" aria-label="Show signal labels"><span>Labels:</span><button type="button" data-v="lbWait" aria-pressed="true">WAIT</button><button type="button" data-v="lbFlop" aria-pressed="true">FLOPPY</button><button type="button" data-v="lbSell" aria-pressed="true">SELL ▼</button><button type="button" data-v="lbBuy" aria-pressed="true">BUY ▲</button><label>Modal $<input id="modal" type="number" min="1" step="1"></label><label>Risiko maks % <input id="by_maks" type="number" min="5" max="100" step="5"></label><label>Slippage <input id="by_slip" type="number" min="0" step="0.005"></label><label>Komisi $ <input id="by_kom" type="number" min="0" step="0.01"></label></div><canvas id="c" aria-label="Grafik candle dengan Bollinger Band"></canvas></div>
 <small id="zinfo"></small><div class="box" id="rencana">Rencana transaksi: menunggu data</div>
 <div id="v" role="status" aria-live="polite">TUNGGU</div>
 <div id="w">Menyambungkan data…</div>
@@ -263,7 +263,7 @@ function set(x){const reload=(x.g&&x.g!==gr)||(x.s&&x.s!==sym);if(x.g||x.s)SEL=n
 if(reload){C=[];$("#v").textContent="TUNGGU";$("#w").textContent="Memuat data…";["#chk","#stat","#risk","#rad","#konf"].forEach(q=>$(q).textContent="");const cv=$("#c");cv.getContext("2d").clearRect(0,0,cv.width,cv.height);mtf();connect(true)}else{render();mtf()}}
 function compare(){if(C.length<900){$("#cmpOut").textContent="Data belum cukup.";return}const c=C.slice(0,-1);
 $("#cmpOut").innerHTML=[[10,1.6],[16,1.3],[16,1.6],[20,2]].map(a=>{const E=ENG.run(c,SP[sym],{n:a[0],k:a[1],ctr:P.ctr});return a[0]+" / "+a[1].toFixed(1)+": "+(E.ok&&E.stat.n?E.stat.n+" transaksi, "+sr(E.stat.mean)+" · "+E.verdict:"tidak ada transaksi layak")}).join("<br>")+"<small>Memilih setelan terbaik dari daftar ini setelah melihat hasilnya adalah bentuk mencocokkan data.</small>"}
-const press=()=>{$("#tf").value=gr;$("#pn").value=P.n;$("#pk").value=P.k;$("#pk2").value=P.k2;$("#ctr").value=P.ctr;$("#use").value=P.use;document.querySelectorAll("[data-p]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===P.n+","+P.k));document.querySelectorAll("[data-s]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===sym));};
+const press=()=>{if($("#by_slip").value!=="")$("#by_slip").value=BY.slip;$("#tf").value=gr;$("#pn").value=P.n;$("#pk").value=P.k;$("#pk2").value=P.k2;$("#ctr").value=P.ctr;$("#use").value=P.use;document.querySelectorAll("[data-p]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===P.n+","+P.k));document.querySelectorAll("[data-s]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===sym));};
 document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>set({s:b.dataset.s}));document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{const a=b.dataset.p.split(",");set({n:+a[0],k:+a[1]})});
 $("#tf").onchange=e=>set({g:+e.target.value});$("#pn").onchange=e=>set({n:+e.target.value});$("#pk").onchange=e=>set({k:+e.target.value});$("#cmp").onclick=compare;$("#pk2").onchange=e=>set({k2:+e.target.value});$("#ctr").onchange=e=>set({ctr:e.target.value});$("#use").onchange=e=>set({use:e.target.value});
 $("#st").onchange=()=>{$("#cmpOut").textContent="";render();mtf()};addEventListener("resize",()=>{dirty=true});
@@ -558,7 +558,7 @@ function sorot(x,B,X,Y,o,E){if(!PILIH||!AJAR)return;const i=C.findIndex(k=>k.t==
 for(let j=Math.max(30,o);j<Math.min(E,C.length-1);j++)if(ciriSama(B,j,Math.sign(C[j].c-C[j].o))===PILIH.k){x.fillStyle="#fff";x.beginPath();x.arc(X(j-o),Y(C[j].l)+10,3,0,7);x.fill()}
 if(i>=o&&i<E){const w=Math.max(10,G.bw+6),k=C[i];x.strokeStyle="#fff";x.lineWidth=2;{const t=[i-1,i,i+1].filter(j=>j>=o&&j<E&&j<C.length),hi=Math.max(...t.map(j=>C[j].h)),lo=Math.min(...t.map(j=>C[j].l)),a=X(t[0]-o)-w/2;x.strokeRect(a,Y(hi)-6,X(t[t.length-1]-o)+w/2-a,Y(lo)-Y(hi)+12)}
 for(const[,g]of GARIS(B)){const m=mutu(B,g,i);x.strokeStyle=m.q===2?"#ff3b4e":m.q===1?"#ffd34d":"#ffffff";x.globalAlpha=m.q?.9:.45;x.lineWidth=5;x.beginPath();for(let j=Math.max(o,i-6);j<=i;j++)j>Math.max(o,i-6)?x.lineTo(X(j-o),Y(g(j))):x.moveTo(X(j-o),Y(g(j)));x.stroke();x.globalAlpha=1;x.lineWidth=2;m.patah.forEach(j=>{if(j<o)return;x.beginPath();x.arc(X(j-o),Y(g(j)),6,0,7);x.stroke()})}}x.restore()}
-document.addEventListener("click",e=>{const v=e.target.dataset&&e.target.dataset.s;if(!v)return;
+document.addEventListener("click",e=>{const v=e.target.dataset&&e.target.dataset.s;if(!v||!e.target.closest("#sorot,#berkas"))return;
 if(v==="unduh"){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(MIRIP)],{type:"application/json"}));a.download="band-radar-aturan.json";a.click();return}
 if(v!=="x"&&PILIH){URUT.push([PILIH.k,MIRIP[PILIH.k]]);MIRIP[PILIH.k]=+v;const i=C.findIndex(k=>k.t===PILIH.t);if(i>=0)delete MANUAL[kunciM(i)]}
 const simpan=v!=="x";PILIH=null;$("#sorot").innerHTML="";simpanMirip();$("#berkas").firstChild.textContent=Object.keys(MIRIP).length+" aturan tersimpan";kabar(simpan?"Tersimpan. Kondisi yang sama kini mengikuti keputusan ini.":"Dibatalkan.");redraw()});
@@ -626,7 +626,9 @@ const c=r.merah||r.habis?"#ff5d73":"#f5b942",px=X(i-o),py=v.d>0?Y(C[i].h)-30:Y(C
 x.fillStyle="#070b15ee";x.fillRect(px-4,py-11,x.measureText(t).width+8,15);x.strokeStyle=x.fillStyle=c;x.strokeRect(px-4,py-11,x.measureText(t).width+8,15);x.fillText(t,px,py);
 if(r.habis&&r.habis>=o){const y=Y(r.batas),x2=X(Math.min(E-1,r.habis)-o);x.setLineDash([5,3]);x.beginPath();x.moveTo(px,y);x.lineTo(x2,y);x.stroke();x.setLineDash([]);x.fillText("batas $"+MODAL,px,y+12)}}x.restore()}
 /* ==== Rencana transaksi lot 0.01. Level = harga chart (bid); biaya: spread, slippage tiap sisi, komisi pulang-pergi ==== */
-const BY={slip:.1,kom:0,maks:50};try{Object.assign(BY,JSON.parse(localStorage.getItem("br:biaya")))}catch(e){}
+/* slippage disimpan per logam: 0.1 wajar untuk emas, terlalu besar untuk perak */
+const BY={sg:.1,sx:.01,kom:0,maks:50};try{const z=JSON.parse(localStorage.getItem("br:biaya"))||{};if(z.sg===undefined&&z.slip!==undefined)z.sg=z.slip;delete z.slip;Object.assign(BY,z)}catch(e){}
+Object.defineProperty(BY,"slip",{get:()=>sym==="frxXAGUSD"?BY.sx:BY.sg,set:v=>{sym==="frxXAGUSD"?BY.sx=v:BY.sg=v}});
 function rencana(B,i,d){const u=OZ[sym],sp=SP[sym],sl_=BY.slip,a=B.atr[i]||1,w=C.slice(Math.max(0,i-5),i+1),
 e=(C[i+1]?C[i+1].o:C[i].c)+(d>0?sp:0)+d*sl_,
 sl=d>0?Math.min(...w.map(z=>z.l))-.1*a:Math.max(...w.map(z=>z.h))+.1*a,
@@ -643,6 +645,10 @@ function peluang(B,d){const hit=list=>{let n=0,h=[0,0,0];for(const i of list){co
 M=peta(B),sig=[],semua=[];for(const k in M)if(M[k].d===d&&/^(BELI|JUAL)/.test(M[k].t))sig.push(+k);for(let i=30;i<C.length-2;i++)semua.push(i);return{s:hit(sig),b:hit(semua)}}
 let PIL_R=null;
 function rencanaGambar(x,B,X,Y,o,E,W,h){const M=peta(B);let i=null;
+/* candle live tanpa sinyal: tanpa garis TP/SL, tampilkan candle perkiraan */
+let nx=null;if(!EXP){if(FOC&&FOC.type==="next"&&!$("#tip").hidden)nx=FOC.i;else if(KT&&KT.pin&&KT.next){const j=C.findIndex(z=>z.t===KT.t);if(j>=0)nx=j}}
+if(nx!==null&&liveTanpaSinyal(B,nx)){const g=berikut(B,nx),slot=nx+1-o;if(g.ok&&!VX.off){const cx=Math.min(X(slot),W-66),w=Math.max(6,G.bw*.9);hantu(x,cx,w,Y,g);x.save();x.font="700 11px system-ui";x.textAlign="right";const t=(g.d>0?"▲ ":"▼ ")+g.p+"% · "+kelasTenaga(g.tenaga),ty=Math.max(12,Y(g.h)-7);x.lineWidth=3;x.strokeStyle="#070b15";x.strokeText(t,W-60,ty);x.fillStyle=warnaNX(g);x.fillText(t,W-60,ty);x.restore()}
+$("#tip").style.visibility="hidden";kartu(B,nx,!!(KT&&KT.pin&&KT.next));return}
 if(FOC&&(FOC.type==="krit"||FOC.type==="empat")&&M[FOC.i]&&/^(BELI|JUAL)/.test(M[FOC.i].t))i=PIL_R=FOC.i;
 else if(PIL_R!==null&&M[PIL_R]&&/^(BELI|JUAL)/.test(M[PIL_R].t))i=PIL_R;
 else for(const k in M)if(/^(BELI|JUAL)/.test(M[k].t))i=+k;
@@ -662,42 +668,107 @@ const k=$("#kartu");
 if(EXP)return;if(KT&&KT.pin){const j=C.findIndex(z=>z.t===KT.t);if(j>=0)kartu(B,j,true);$("#tip").style.visibility="hidden";return}
 const sorot=!!FOC&&(FOC.type==="krit"||FOC.type==="empat")&&!$("#tip").hidden;$("#tip").style.visibility=sorot?"hidden":"";
 if(sorot)kartu(B,FOC.i,false);else if(k)k.hidden=true}
+/* ==== Candle berikutnya: dipakai bila candle live / close terakhir belum punya sinyal BELI/JUAL ==== */
+let NX=null,NXKEY="";
+const adaSinyal=(B,i)=>{const v=peta(B)[i];return!!v&&/^(BELI|JUAL)/.test(v.t)};
+/* lingkaran rim mekar pada candle i: titik sudut (p) atau candle konfirmasinya (q) */
+const lingkaran=(B,i)=>{const L=mekarList(B);return L.find(m=>m.q===i)||L.find(m=>m.p===i)||null};
+const liveTanpaSinyal=(B,i)=>i>=30&&i>=C.length-2&&i<C.length&&!adaSinyal(B,i)&&!lingkaran(B,i);
+const kelasTenaga=v=>v<.3?"LEMAH":v<.8?"SEDANG":"KUAT";
+/* sebaran candle SESUDAH keadaan serupa (rim, lebar band, bentuk). Hanya pasangan candle yang sudah close. */
+function berikut(B,i){const k=C[i],key=[sym,gr,C.length,i,k.t,k.h,k.l,k.c,P.n,P.k].join();if(key===NXKEY)return NX;NXKEY=key;
+const tipe=shape(B,C,i).type;let a=similar(B,C,i).a.filter(j=>j+1<=C.length-2&&B.atr[j]>0);const sama=a.filter(j=>shape(B,C,j).type===tipe),bentuk=sama.length>=30;if(bentuk)a=sama;
+const m=a.length;if(m<30)return NX={ok:false,m:m};
+const arah=j=>Math.sign(C[j+1].c-C[j+1].o),up=a.filter(j=>arah(j)>0).length,dn=a.filter(j=>arah(j)<0).length,d=up>=dn?1:-1,nd=Math.max(up,dn);
+let tot=0,bu=0;for(let j=P.n+20;j<C.length-2;j++){tot++;if(d*(C[j+1].c-C[j+1].o)>0)bu++}
+const s=a.filter(j=>arah(j)===d),badan=j=>Math.abs(C[j+1].c-C[j+1].o)/B.atr[j],atas=j=>(C[j+1].h-Math.max(C[j+1].o,C[j+1].c))/B.atr[j],bawah=j=>(Math.min(C[j+1].o,C[j+1].c)-C[j+1].l)/B.atr[j],
+atr=B.atr[Math.min(i,C.length-2)],o=k.c,c=o+d*med(s.map(badan))*atr,semua=a.map(badan),jenis={};
+a.forEach(j=>{const t=shape(B,C,j+1).type;jenis[t]=(jenis[t]||0)+1});
+return NX={ok:true,m:m,bentuk:bentuk,d:d,p:pct(nd,m),up:pct(up,m),dn:pct(dn,m),pasti:signif(nd,m,bu/tot)&&nd/m>=.55,
+tenaga:med(semua),bagi:[pct(semua.filter(v=>v<.3).length,m),pct(semua.filter(v=>v>=.3&&v<.8).length,m),pct(semua.filter(v=>v>=.8).length,m)],
+o:o,c:c,h:Math.max(o,c)+med(s.map(atas))*atr,l:Math.min(o,c)-med(s.map(bawah))*atr,jenis:Object.entries(jenis).sort((x,y)=>y[1]-x[1]).slice(0,3).map(t=>[INFO[t[0]][0],pct(t[1],m)])}}
+const warnaNX=g=>g.pasti?warna(g.d):"#93a1c0";
+function nextTeks(B,i){const g=berikut(B,i),k=C[i],live=i===C.length-1,umur=Date.now()/1000-C[C.length-1].t,lama=CACHED||umur>gr*3,v=peta(B)[i],atr=B.atr[Math.min(i,C.length-2)]||1;
+let h="<b style='font-size:15px;color:#f5b942'>BELUM ADA SINYAL BELI/JUAL</b>"+(v?" · "+v.t:"")+"<br><b>"+(live?"Perkiraan candle BERIKUTNYA, sesudah yang sedang berjalan":"Perkiraan candle sesudah "+jam(k.t))+"</b> ("+jam(k.t+gr)+" WIB)";
+if(lama)h+="<br><span style='color:#f5b942'>Data tertunda atau pasar tutup.</span>";
+if(live&&!lama)h+="<br>Candle berjalan: "+(k.c>k.o?"naik ":k.c<k.o?"turun ":"tetap ")+f(Math.abs(k.c-k.o))+" (tenaga "+kelasTenaga(Math.abs(k.c-k.o)/atr)+"), sisa "+dur(gr-umur).replace(/^00:/,"")+". Perkiraan berubah sampai candle ini close.";
+if(!g.ok)return h+"<br><br><b>Tidak ditebak:</b> kasus serupa baru "+g.m+" (minimal 30).";
+h+="<div style='font-size:21px;font-weight:800;color:"+warnaNX(g)+"'>"+(g.d>0?"▲ Condong NAIK ":"▼ Condong TURUN ")+g.p+"%</div>"+(g.pasti?"Lebih tinggi dari kebiasaan pada data ini. Bukan kepastian.":"<b>Arah belum dapat ditentukan</b> (setara kebetulan).")+
+"<br>Naik "+g.up+"% · turun "+g.dn+"%<br><b>Intensitas: "+kelasTenaga(g.tenaga)+"</b> (badan tengah "+f(g.tenaga*atr)+")<br>Lemah "+g.bagi[0]+"% · sedang "+g.bagi[1]+"% · kuat "+g.bagi[2]+"%"+
+"<br><b>Jenis candle paling sering:</b> "+g.jenis.map(t=>t[0]+" "+t[1]+"%").join(", ")+
+"<br><b>Gambar candle perkiraan:</b> O "+f(g.o)+" · H "+f(g.h)+" · L "+f(g.l)+" · C "+f(g.c)+
+"<small>Dari "+g.m+" kejadian dengan posisi rim dan lebar band serupa"+(g.bentuk?", bentuk candle sama":"")+". Candle putus-putus adalah nilai tengah, bukan harga pasti.</small>";return h}
+function hantu(x,cx,w,Y,g){x.save();x.strokeStyle=x.fillStyle=warnaNX(g);x.lineWidth=2;x.setLineDash([4,3]);x.beginPath();x.moveTo(cx,Y(g.h));x.lineTo(cx,Y(Math.max(g.o,g.c)));x.moveTo(cx,Y(Math.min(g.o,g.c)));x.lineTo(cx,Y(g.l));x.stroke();
+const y=Y(Math.max(g.o,g.c)),t=Math.max(3,Y(Math.min(g.o,g.c))-y);x.strokeRect(cx-w/2,y,w,t);x.globalAlpha=.3;x.fillRect(cx-w/2,y,w,t);x.restore()}
+function gambarNext(){const cv=$("#kc"),{B,i}=KT,g=berikut(B,i),W=600,H=400,r=3;if(cv.width!==W*r){cv.width=W*r;cv.height=H*r}const x=cv.getContext("2d");x.setTransform(r,0,0,r,0,0);x.fillStyle="#070b15";x.fillRect(0,0,W,H);
+const z=C.length-1,a=Math.max(0,z-23),V=C.slice(a,z+1),all=V.flatMap(k=>[k.h,k.l]).concat(g.ok?[g.h,g.l]:[]),hi=Math.max(...all),lo=Math.min(...all),Y=p=>24+(hi-p)/(hi-lo||1)*(H-48),bw=430/(V.length+2),X=j=>(j-a+.5)*bw;
+x.save();x.beginPath();x.rect(0,0,430,H);x.clip();x.setTransform(r*KT.z,0,0,r*KT.z,r*KT.x,r*KT.y);
+const garis=(q,c,t)=>{x.strokeStyle=c;x.lineWidth=t;x.beginPath();V.forEach((k,n)=>n?x.lineTo(X(a+n),Y(q(a+n))):x.moveTo(X(a),Y(q(a))));x.stroke()};
+for(const s of[1,-1]){garis(j=>B.mid[j]+s*P.k*B.sd[j],"#4fc3f7",1.5);garis(j=>B.mid[j]+s*P.k2*B.sd[j],"#a99bff",1)}garis(j=>B.sma[j],"#8a7a5a",1);garis(j=>B.ema[j],"#ffb454",1.5);
+V.forEach((k,n)=>{const j=a+n;x.fillStyle=k.c>=k.o?"#2dd4a7":"#ff5d73";x.fillRect(X(j)-.5,Y(k.h),1,Math.max(1,Y(k.l)-Y(k.h)));x.fillRect(X(j)-bw*.35,Y(Math.max(k.o,k.c)),bw*.7,Math.max(1,Math.abs(Y(k.o)-Y(k.c))))});
+x.strokeStyle="#f5b942";x.lineWidth=1.5;x.strokeRect(X(i)-bw/2,Y(C[i].h)-4,bw,Y(C[i].l)-Y(C[i].h)+8);
+if(g.ok)hantu(x,X(i+1),bw*.9,Y,g);x.restore();x.setTransform(r,0,0,r,0,0);
+x.fillStyle="#e6edfb";x.font="700 12px system-ui";x.textAlign="left";x.fillText("Candle berikutnya · "+jam(C[i].t+gr)+" · bukan sinyal",6,14);
+if(!g.ok){x.fillStyle="#f5b942";x.fillText("Kasus belum cukup",440,200);return}
+const c=warnaNX(g),n=g.tenaga<.3?1:g.tenaga<.8?2:3;x.fillStyle=c;x.font="800 44px system-ui";x.fillText(g.d>0?"▲":"▼",440,90);x.font="800 22px system-ui";x.fillText((g.d>0?"NAIK ":"TURUN ")+g.p+"%",440,122);
+x.font="700 11px system-ui";x.fillText(g.pasti?"condong, bukan pasti":"setara kebetulan",440,140);x.fillStyle="#e6edfb";x.fillText("Intensitas: "+kelasTenaga(g.tenaga),440,176);
+for(let q=0;q<3;q++){x.fillStyle=q<n?c:"#27324f";x.fillRect(440+q*40,186,34,10)}
+x.fillStyle="#e6edfb";x.fillText(g.jenis[0][0],440,230);x.fillText("paling sering ("+g.jenis[0][1]+"%)",440,246);
+x.fillStyle="#93a1c0";[["Tinggi",g.h],["Tutup",g.c],["Buka",g.o],["Rendah",g.l]].forEach((q,j)=>x.fillText(q[0]+" ≈ "+f(q[1]),440,290+j*18))}
 /* ==== Kartu sorotan: gambar rencana (digambar ulang, tajam saat di-zoom) + penjelasan ==== */
 let KT=null,KT_TUTUP=null;
 /* pin=true (klik): kartu diam, besar, tidak hilang sampai Tutup */
 function kartu(B,i,pin){let el=$("#kartu");if(!el){el=document.createElement("div");el.id="kartu";el.setAttribute("role","dialog");el.setAttribute("aria-label","Rencana entry");
-el.innerHTML="<div class='row' style='position:sticky;top:-8px;background:#0b1122;padding:6px 0;z-index:1'><button type='button' data-z='in'>Zoom +</button><button type='button' data-z='out'>Zoom −</button><button type='button' data-z='0'>Reset</button><button type='button' data-z='png'>Simpan PNG</button><button type='button' data-z='x'>Tutup ✕</button><span id='kp'></span></div><canvas id='kc' aria-label='Gambar rencana entry' style='display:block;height:auto;margin:6px auto;aspect-ratio:3/2;touch-action:none;cursor:grab'></canvas><div id='kd'></div>";
+el.innerHTML="<div class='row' style='position:sticky;top:-8px;background:#0b1122;padding:6px 0;z-index:1'><button type='button' data-z='in'>Zoom +</button><button type='button' data-z='out'>Zoom −</button><button type='button' data-z='0'>Reset</button><button type='button' data-z='png'>Simpan PNG</button><button type='button' data-z='x'>Tutup ✕</button><span id='kp'></span></div><canvas id='kc' aria-label='Gambar rencana entry' style='display:block;height:auto;margin:6px auto;aspect-ratio:600/520;touch-action:none;cursor:grab'></canvas><div id='kd'></div>";
 document.body.append(el);pasangKartu(el)}
-const v=peta(B)[i],sinyal=!!v&&/^(BELI|JUAL)/.test(v.t),d=sinyal?v.d:(Math.sign(C[i].c-C[i].o)||Math.sign(C[i].c-B.ema[i])||1),t=C[i].t;
-if(!KT||KT.t!==t){KT={t:t,z:1,x:0,y:0};el.scrollTop=0}Object.assign(KT,{B:B,i:i,d:d,sinyal:sinyal,pin:!!pin});el.hidden=false;
+let m=null;if(!adaSinyal(B,i)){m=lingkaran(B,i);if(m)i=m.q}
+const v=peta(B)[i],sinyal=!!v&&/^(BELI|JUAL)/.test(v.t),tanda=sinyal?null:m||(!v&&KOTAK.find(k=>k.i===i))||null,d=sinyal?v.d:tanda?tanda.d:(Math.sign(C[i].c-C[i].o)||Math.sign(C[i].c-B.ema[i])||1),t=C[i].t;
+if(!KT||KT.t!==t){KT={t:t,z:1,x:0,y:0};el.scrollTop=0}const next=!sinyal&&!tanda&&i>=C.length-2,polos=!sinyal&&!tanda&&!next;Object.assign(KT,{B:B,i:i,d:d,sinyal:sinyal,next:next,polos:polos,m:m,pin:!!pin});el.hidden=false;
 el.style.cssText="position:fixed;z-index:30;box-sizing:border-box;overflow:auto;background:#0b1122;border:2px solid #c9a8ff;border-radius:12px;padding:8px;font-size:13px;box-shadow:0 10px 30px #000d;left:8px;top:8px;"+(pin?"width:calc(100vw - 16px);height:calc(100dvh - 16px)":"width:min(560px,calc(100vw - 16px));max-height:calc(100dvh - 16px);pointer-events:none");
-$("#kc").style.width=pin?"min(100%,118dvh)":"100%";$("#kp").textContent=pin?"Terkunci: scroll / cubit untuk zoom":"Klik candle untuk mengunci dan memperbesar";
-$("#kc").style.display=sinyal?"block":"none";el.querySelectorAll("[data-z]").forEach(b=>b.hidden=!sinyal&&b.dataset.z!=="x");if(sinyal)gambarKartu();else $("#kp").textContent="";
-const h=sinyal?tabelKartu(B,i,d,sinyal):"<b style='font-size:15px;color:#f5b942'>BELUM ADA SINYAL BELI/JUAL"+(i===C.length-1?" (candle masih berjalan)":"")+"</b><br>Entry, SL, TP dan peluang tidak dihitung. Tunggu label sinyal pada candle yang sudah close.<details><summary>Kriteria yang belum terpenuhi</summary>"+kritTeks(B,i,d)+"</details>",kd=$("#kd");if(kd.innerHTML!==h)kd.innerHTML=h}
+$("#kc").style.width=pin?"min(100%,96dvh)":"100%";$("#kp").textContent=pin?"Terkunci: scroll / cubit untuk zoom":"Klik candle untuk mengunci dan memperbesar";
+$("#kc").style.display="block";el.querySelectorAll("[data-z]").forEach(b=>b.hidden=false);el.setAttribute("aria-label",next?"Perkiraan candle berikutnya":"Chart candle");$("#kc").style.aspectRatio=next?"3/2":"600/520";gambarKartu();
+const h=sinyal||tanda?tabelKartu(B,i,d,sinyal):next?nextTeks(B,i):"<b style='color:#f5b942'>Tidak ada sinyal pada candle ini.</b>",kd=$("#kd");if(kd.innerHTML!==h)kd.innerHTML=h}
 function tabelKartu(B,i,d,sinyal){const q=rencana(B,i,d),r=jalan(q),P=peluang(B,d),$$=v=>(v<0?"-$":"+$")+Math.abs(v).toFixed(2),
 baris=[["TP3",q.tp[2],3*q.R,2,"#7cf5d0"],["TP2",q.tp[1],2*q.R,1,"#2dd4a7"],["TP1",q.tp[0],q.R,0,"#4fc3f7"],["Impas",q.be,0,-1,"#f5b942"],["Entry",q.e,null,-1,"#fff"],["SL",q.sl,-q.R,-1,"#ff5d73"]];
 return"<b style='font-size:15px;color:"+(q.layak?"#2dd4a7":"#ff5d73")+"'>"+(i===C.length-1?"CANDLE BERJALAN, angka masih berubah · ":"")+(sinyal?"":"SIMULASI, bukan sinyal · ")+(d>0?"BELI ":"JUAL ")+jam(C[i].t)+": "+(q.layak?"risiko masuk batas":"LEWATI, risiko "+Math.round(q.R/MODAL*100)+"% dari modal $"+MODAL)+"</b><table style='width:100%;text-align:right'><tr><th style='text-align:left'>Level</th><th>Harga</th><th>Bersih</th><th>% modal</th><th>Kejadian</th><th>Peluang riwayat</th></tr>"+
 baris.map(([n,v,u,m,c])=>"<tr style='color:"+c+"'><td style='text-align:left'>"+n+"</td><td>"+f(v)+"</td><td>"+(u===null?"":$$(u))+"</td><td>"+(u?Math.round(u/MODAL*100)+"%":"")+"</td><td>"+(m>=0?(r.kena[m]?"candle ke-"+r.kena[m]:r.sl?"tidak (SL dulu)":"belum"):n==="SL"&&r.sl?"kena, candle ke-"+r.sl:"")+"</td><td>"+(m<0?"":!sinyal?(P.b.n<30?"sampel kurang":"acak "+P.b.p[m]+"%"):P.s.n<30?"belum bisa dinilai ("+P.s.n+" sinyal)":P.s.p[m]+"% (acak "+P.b.p[m]+"%)")+"</td></tr>").join("")+
-"</table><small>Lot 0.01, termasuk spread "+SP[sym]+", slippage "+BY.slip+" tiap sisi, komisi $"+BY.kom+". Level dihitung dari rumus (SL di ujung 6 candle, TP 1-3 kali risiko), bukan ramalan harga.</small><details><summary>Kriteria sinyal</summary>"+kritTeks(B,i,d)+"</details>"}
+"</table><small>Lot 0.01, termasuk spread "+SP[sym]+", slippage "+BY.slip+" tiap sisi, komisi $"+BY.kom+". Level dihitung dari rumus (SL di ujung 6 candle, TP 1-3 kali risiko), bukan ramalan harga.</small>"+(sinyal?"<details><summary>Kriteria sinyal</summary>"+kritTeks(B,i,d)+"</details>":"")}
 let TK=null;
 document.addEventListener("pointerdown",e=>{TK=e.target.id==="c"?{x:e.clientX,y:e.clientY}:null});
 document.addEventListener("pointerup",e=>{const t=TK;TK=null;if(!t||AJAR||!G||!LAST||e.target.id!=="c"||Math.hypot(e.clientX-t.x,e.clientY-t.y)>8)return;
-const i=G.o+Math.floor((e.clientX-e.target.getBoundingClientRect().left)/G.bw);if(i>=30&&i<C.length){$("#tip").hidden=true;kartu(LAST[0],i,true)}});
-function gambarKartu(){const cv=$("#kc"),{B,i,d}=KT,q=rencana(B,i,d),W=600,H=400,r=3;
-if(cv.width!==W*r){cv.width=W*r;cv.height=H*r}const x=cv.getContext("2d");x.setTransform(r,0,0,r,0,0);x.fillStyle="#070b15";x.fillRect(0,0,W,H);x.save();x.beginPath();x.rect(0,0,430,H);x.clip();x.setTransform(r*KT.z,0,0,r*KT.z,r*KT.x,r*KT.y);
-const a=Math.max(0,i-24),z=Math.min(C.length-1,i+30),V=C.slice(a,z+1),lv=[["TP3",q.tp[2],3*q.R,"#7cf5d0"],["TP2",q.tp[1],2*q.R,"#2dd4a7"],["TP1",q.tp[0],q.R,"#4fc3f7"],["Entry",q.e,null,"#ffffff"],["SL",q.sl,-q.R,"#ff5d73"]],
-all=V.flatMap(k=>[k.h,k.l]).concat(lv.map(v=>v[1])),hi=Math.max(...all),lo=Math.min(...all),Y=p=>18+(hi-p)/(hi-lo||1)*(H-36),bw=430/(V.length+Math.max(0,14-(z-i))),X=j=>(j-a+.5)*bw;
+const rc=e.target.getBoundingClientRect(),L=sasaranTanda(e.clientX-rc.left,e.clientY-rc.top,e.pointerType==="touch"),i=L?L.i:G.o+Math.floor((e.clientX-rc.left)/G.bw);if(i>=30&&i<C.length){$("#tip").hidden=true;kartu(LAST[0],i,true)}});
+/* rincian Entry, biaya dan TP di bawah chart, ikut tersimpan di PNG */
+function panelBiaya(x,B,i,d,q,jl){const u=OZ[sym],sp=SP[sym],sl=BY.slip,buka=C[i+1]?C[i+1].o:C[i].c,$$=v=>"$"+v.toFixed(2),jarak=Math.max(0,d*(q.e-q.sl))*u,
+lawan=d*(C[i].c-B.sma[i])<0&&d*(C[i].c-B.ema[i])<0;
+x.fillStyle="#0b1122";x.fillRect(0,400,600,120);x.textAlign="left";
+const baris=(t,y,c,tebal)=>{x.font=(tebal?"700 ":"500 ")+"11.5px system-ui";x.fillStyle=c||"#e6edfb";x.fillText(t,8,y,584)};
+baris("ENTRY "+f(q.e)+" = "+(C[i+1]?"buka candle berikutnya ":"harga kini ")+f(buka)+(d>0?" + spread "+f(sp)+" + slippage ":" − slippage ")+f(sl),418,"#fff",true);
+baris("RISIKO "+$$(q.R)+" = jarak ke SL "+f(q.sl)+" "+$$(jarak)+(d<0?" + spread "+$$(sp*u):"")+" + slippage keluar "+$$(sl*u)+" + komisi "+$$(BY.kom),437,"#ff8fa0",true);
+baris("Impas "+f(q.be)+"  ·  TP1 "+f(q.tp[0])+" (+"+$$(q.R)+")  ·  TP2 "+f(q.tp[1])+" (+"+$$(2*q.R)+")  ·  TP3 "+f(q.tp[2])+" (+"+$$(3*q.R)+")",456,"#4fc3f7");
+baris("Lot 0.01 = "+u+" oz  ·  risiko "+Math.round(q.R/MODAL*100)+"% dari modal $"+MODAL+", batas "+BY.maks+"%  →  "+(q.layak?"masuk batas":"LEWATI"),475,q.layak?"#2dd4a7":"#f5b942");
+const kena=jl.kena.map((n,k)=>n?"TP"+(k+1)+" candle ke-"+n:"").filter(Boolean);
+baris("Kejadian: "+(kena.length?kena.join(", ")+(jl.sl?", lalu SL candle ke-"+jl.sl:""):jl.sl?"SL kena pada candle ke-"+jl.sl:"SL dan TP belum tersentuh"),494,jl.sl&&!kena.length?"#ff5d73":"#e6edfb");
+if(lawan)baris("⚠ Melawan tren: close "+(d>0?"di bawah":"di atas")+" SMA dan EMA.",512,"#f5b942",true)}
+function gambarKartu(){if(KT.next)return gambarNext();const cv=$("#kc"),{B,i,d}=KT,q=rencana(B,i,d),W=600,H=400,HT=520,r=3;
+if(cv.width!==W*r||cv.height!==HT*r){cv.width=W*r;cv.height=HT*r}const x=cv.getContext("2d");x.setTransform(r,0,0,r,0,0);x.fillStyle="#070b15";x.fillRect(0,0,W,HT);x.save();x.beginPath();x.rect(0,0,430,H);x.clip();x.setTransform(r*KT.z,0,0,r*KT.z,r*KT.x,r*KT.y);
+const a=Math.max(0,i-24),z=Math.min(C.length-1,i+30),V=C.slice(a,z+1),lv=[["TP3",q.tp[2],3*q.R,"#7cf5d0"],["TP2",q.tp[1],2*q.R,"#2dd4a7"],["TP1",q.tp[0],q.R,"#4fc3f7"],["Entry",q.e,null,"#ffffff"],["SL",q.sl,-q.R,"#ff5d73"],["Impas",q.be,0,"#f5b942"]].slice(0,KT.polos?0:6),m=KT.m,
+all=V.flatMap(k=>[k.h,k.l]).concat(lv.map(v=>v[1]),m&&m.p>=a?[B.rim(-m.d,m.p)]:[]),hi=Math.max(...all),lo=Math.min(...all),Y=p=>30+(hi-p)/(hi-lo||1)*(H-44),bw=430/(V.length+Math.max(0,14-(z-i))),X=j=>(j-a+.5)*bw;
 const garis=(g,c,w)=>{x.strokeStyle=c;x.lineWidth=w;x.beginPath();V.forEach((k,n)=>n?x.lineTo(X(a+n),Y(g(a+n))):x.moveTo(X(a),Y(g(a))));x.stroke()};
 x.save();x.beginPath();x.rect(0,0,430,H);x.clip();for(const s of[1,-1]){garis(j=>B.mid[j]+s*P.k*B.sd[j],"#4fc3f7",1.5);garis(j=>B.mid[j]+s*P.k2*B.sd[j],"#a99bff",1)}garis(j=>B.sma[j],"#8a7a5a",1);garis(j=>B.ema[j],"#ffb454",1.5);
 V.forEach((k,n)=>{const j=a+n;x.fillStyle=k.c>=k.o?"#2dd4a7":"#ff5d73";x.fillRect(X(j)-.5,Y(k.h),1,Math.max(1,Y(k.l)-Y(k.h)));x.fillRect(X(j)-bw*.35,Y(Math.max(k.o,k.c)),bw*.7,Math.max(1,Math.abs(Y(k.o)-Y(k.c))))});x.restore();
-x.strokeStyle="#c9a8ff";x.lineWidth=1.5;x.strokeRect(X(i)-bw/2-1,Y(C[i].h)-4,bw+2,Y(C[i].l)-Y(C[i].h)+8);x.restore();x.setTransform(r,0,0,r,0,0);
+x.strokeStyle="#c9a8ff";x.lineWidth=1.5;x.strokeRect(X(i)-bw/2-1,Y(C[i].h)-4,bw+2,Y(C[i].l)-Y(C[i].h)+8);if(m&&m.p>=a){x.strokeStyle=warna(m.d);x.lineWidth=2.5;x.beginPath();x.arc(X(m.p),Y(B.rim(-m.d,m.p)),8,0,7);x.stroke()}
+const jl=KT.polos?null:jalan(q),tanda=(j,t,c,y)=>{if(j>z)return;x.fillStyle=c;x.font="700 9px system-ui";x.textAlign="center";x.fillText(t,X(j),y)};
+if(jl){if(C[i+1]){x.fillStyle="#fff";x.beginPath();x.arc(X(i+1),Y(C[i+1].o),3,0,7);x.fill()}
+if(jl.sl)tanda(i+jl.sl,"✕ SL","#ff5d73",d>0?Y(C[i+jl.sl].l)+12:Y(C[i+jl.sl].h)-5);
+jl.kena.forEach((n,k)=>{if(n)tanda(i+n,"✓TP"+(k+1),"#2dd4a7",d>0?Y(C[i+n].h)-5-k*10:Y(C[i+n].l)+12+k*10)})}
+x.restore();x.setTransform(r,0,0,r,0,0);if(jl)panelBiaya(x,B,i,d,q,jl);
 let lalu=-99;x.font="700 11px system-ui";x.textAlign="left";for(const[n,v,u,c]of lv.slice().sort((m,k)=>k[1]-m[1])){const y=Y(v)*KT.z+KT.y;if(y<14||y>H-4)continue;x.strokeStyle=x.fillStyle=c;x.lineWidth=1;x.setLineDash(n==="Entry"?[]:[5,3]);x.beginPath();x.moveTo(Math.max(0,Math.min(430,X(i)*KT.z+KT.x)),y);x.lineTo(434,y);x.stroke();x.setLineDash([]);
 lalu=Math.max(y+4,lalu+13);x.fillText(n+" "+f(v)+(u===null?"":" "+(u<0?"-$":"+$")+Math.abs(u).toFixed(2)),438,lalu)}
-x.fillStyle="#e6edfb";x.fillText((d>0?"BELI ":"JUAL ")+jam(C[i].t)+(KT.sinyal?"":" · simulasi, bukan sinyal")+(q.layak?"":" · LEWATI: risiko di atas batas"),6,12)}
+x.fillStyle="#e6edfb";x.fillText(KT.polos?jam(C[i].t)+" · tidak ada sinyal":(d>0?"BELI ":"JUAL ")+jam(C[i].t)+(KT.sinyal?"":(m?" · lingkaran rim mekar":" · tanda chart")+", simulasi")+(q.layak?"":" · LEWATI"),6,14)}
 function pasangKartu(el){const cv=el.querySelector("#kc"),P2=new Map;
 const zoom=(m,cx,cy)=>{const z=Math.max(1,Math.min(14,KT.z*m)),k=z/KT.z;KT.x=cx-(cx-KT.x)*k;KT.y=cy-(cy-KT.y)*k;KT.z=z;batas()},
 batas=()=>{KT.x=Math.min(0,Math.max(430*(1-KT.z),KT.x));KT.y=Math.min(0,Math.max(400*(1-KT.z),KT.y));gambarKartu()},
-titik=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*600/r.width,(e.clientY-r.top)*400/r.height]};
+titik=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*600/r.width,(e.clientY-r.top)*(KT.next?400:520)/r.height]};
 el.onclick=e=>{const v=e.target.dataset.z;if(!v)return;if(v==="in")zoom(1.4,300,200);else if(v==="out")zoom(1/1.4,300,200);else if(v==="0"){KT.z=1;KT.x=KT.y=0;gambarKartu()}else if(v==="x"){el.hidden=true;KT.pin=false;off();redraw()}
 else cv.toBlob(b=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="rencana_"+sym+"_"+KT.t+".png";a.click()})};
 cv.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.15:1/1.15,...titik(e))};cv.ondblclick=e=>zoom(2,...titik(e));
@@ -761,7 +832,7 @@ $("#e4t").innerHTML="<b>Empat tahap (candle terakhir yang close): "+st+"</b><br>
 function empatCsv(){if(!LAST||C.length<14)return;const B=calc(C,RULE()),t="waktu_utc,open,high,low,close,sma,ema,rim_atas,rim_bawah,atr,sinyal\n"+C.slice(0,-1).map((k,i)=>{const v=label4(B,i);return[new Date(k.t*1000).toISOString(),k.o,k.h,k.l,k.c,B.sma[i].toFixed(3),B.ema[i].toFixed(3),B.rim(1,i).toFixed(3),B.rim(-1,i).toFixed(3),B.atr[i].toFixed(3),v?(v.t.startsWith("WAIT")?(/WAIT \d/.test(v.t)?v.t.replace(" ",""):"WAIT_"+(v.d>0?"BELI":"JUAL")):v.t):""].join(",")}).join("\n"),a=document.createElement("a");
 a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download="candle_"+sym+"_"+gr+"s.csv";document.body.append(a);a.click();a.remove()}
 $("#e4csv").onclick=empatCsv;
-for(const k in BY){const el=$("#by_"+k);el.value=BY[k];el.onchange=()=>{BY[k]=Math.max(0,+el.value||0);try{localStorage.setItem("br:biaya",JSON.stringify(BY))}catch(_){}redraw()}}
+for(const k of["maks","slip","kom"]){const el=$("#by_"+k);el.value=BY[k];el.onchange=()=>{BY[k]=Math.max(0,+el.value||0);try{localStorage.setItem("br:biaya",JSON.stringify(BY))}catch(_){}redraw()}}
 $("#modal").value=MODAL;$("#modal").onchange=e=>{MODAL=Math.max(1,+e.target.value||10);try{localStorage.setItem("br:modal",MODAL)}catch(_){}redraw()};
 $("#csv").onclick=csv;
 /* radar rim: sisi, lama menempel, dan lebar band */
@@ -949,7 +1020,7 @@ x.shadowBlur=0;x.strokeStyle="#ffffff";x.lineWidth=1.5;x.strokeRect(ZX(i)-step/2
 /* label atau lingkaran di bawah pointer */
 function sasaranTanda(px,y,sentuh){const t=sentuh?10:4;let best=null,j=1e9;for(const k of KOTAK){if(px<k.x-t||px>k.x+k.w+t||y<k.y-t||y>k.y+k.h+t)continue;const r=Math.hypot(px-k.x-k.w/2,y-k.y-k.h/2);if(r<j){j=r;best=k}}
 return best&&{type:"krit",i:best.i,d:best.d,m:best.m}}
-function fokus(x,B,X,Y,o,E){if(!HL||!FOC||$("#tip").hidden)return;if(FOC.type==="krit"){kritSorot(x,B,X,Y,o,E,FOC);return}if(FOC.type==="empat"){empatSorot(x,B,X,Y,o,E,FOC.i);return}if(FOC.type==="mekar"){mekarSorot(x,B,X,Y,o,E,FOC.m);return}if(FOC.type==="ma"){maSorot(x,B,X,Y,o,E,FOC.i);return}if(FOC.type==="picu"||FOC.type==="gejala")return;const a=dukung(B);if(!a)return;const n=a.n,d=a.d,c=a.col,bw=G.bw;x.save();x.lineCap="round";
+function fokus(x,B,X,Y,o,E){if(!HL||!FOC||$("#tip").hidden)return;if(FOC.type==="krit"){kritSorot(x,B,X,Y,o,E,FOC);return}if(FOC.type==="empat"){empatSorot(x,B,X,Y,o,E,FOC.i);return}if(FOC.type==="mekar"){mekarSorot(x,B,X,Y,o,E,FOC.m);return}if(FOC.type==="ma"){maSorot(x,B,X,Y,o,E,FOC.i);return}if(FOC.type==="picu"||FOC.type==="gejala"||FOC.type==="next")return;const a=dukung(B);if(!a)return;const n=a.n,d=a.d,c=a.col,bw=G.bw;x.save();x.lineCap="round";
 const rim=(side,val,col,from)=>{x.strokeStyle=col;x.shadowColor=col;x.shadowBlur=12;x.lineWidth=5;x.beginPath();let s=false;for(let i=Math.max(o,from);i<Math.min(E,C.length);i++){const px=X(i-o),py=Y(val(side,i));s?x.lineTo(px,py):x.moveTo(px,py);s=true}x.stroke()};
 if(FOC.type==="rim")rim(FOC.d,(s,i)=>B.mid[i]+s*FOC.k*B.sd[i],"#e6edfb",o);
 rim(d,(s,i)=>B.rim(s,i),a.g.it[0].ok?G2:A2,n-4);rim(-d,(s,i)=>B.rim(s,i),a.g.it[1].ok&&a.g.it[0].ok!==null?G2:A2,n-4);
@@ -962,8 +1033,10 @@ function point(e){const cv=$("#c"),t=$("#tip");if(!HL||!G||!LAST||C.length<P.n+4
 FOC=out?(on("proj")&&!VX.off&&i>=G.o+G.m&&proj(B)?{type:"proj"}:null):sasaran(B,i,y,e.pointerType==="touch");
 if(!VX.off&&i>=C.length){const T=pemicu(B),Y=p=>Math.max(22,Math.min(G.h-20,16+(G.top-p)/(G.top-G.bot||1)*(G.h-32)));if([1,-1].some(d=>T[d]!==undefined&&Math.abs(y-Y(T[d]))<=14))FOC={type:"picu"}}
 if(!VX.off&&e.clientX-r.left<230&&y>=14&&y<16+22*gejala(B).now.length)FOC={type:"gejala"};
-if(!out){const P4=peta(B),z=lihat(P4[i])?i:lihat(P4[i+1])?i+1:0;if(z)FOC={type:"empat",i:z};const L=sasaranTanda(e.clientX-r.left,y,e.pointerType==="touch");if(L)FOC=L;else if(z){const v=label4(B,z);FOC={type:"krit",i:z,d:v.d||Math.sign(C[z].c-C[z].o)||1}}}
-if(out&&!FOC){t.hidden=true;redraw();return}HOV=out?null:i;MY=y;t.innerHTML=FOC?(FOC.type==="krit"?kritTeks(B,FOC.i,FOC.d):FOC.type==="empat"?(/^(BELI|JUAL)/.test((label4(B,FOC.i)||{}).t)?kritTeks(B,FOC.i,label4(B,FOC.i).d)+"<hr>":"")+empatTeks(B,FOC.i):FOC.type==="mekar"?(mekarSah(B,FOC.m)?mekarTeks(B,FOC.m):kritTeks(B,FOC.m.q,FOC.m.d)):FOC.type==="ma"?maTeks(B,FOC.i):FOC.type==="picu"?picuTeks():FOC.type==="gejala"?gejalaTeks(B):fokusTeks(B,FOC.type)):explain(B,C,i);t.hidden=false;redraw();const w=t.offsetWidth,h=t.offsetHeight;
+if(!out){const P4=peta(B),z=lihat(P4[i])?i:lihat(P4[i+1])?i+1:0;if(z)FOC={type:"empat",i:z};const L=sasaranTanda(e.clientX-r.left,y,e.pointerType==="touch");if(L)FOC=L;else if(z){const v=label4(B,z);FOC={type:"krit",i:z,d:v.d||Math.sign(C[z].c-C[z].o)||1}}
+/* lingkaran mekar, tanda sinyal mesin/SMC, dan label BELI/JUAL tetap seperti semula */
+const tanda=L&&(L.m||!peta(B)[L.i]||adaSinyal(B,L.i));if(!tanda&&liveTanpaSinyal(B,i))FOC={type:"next",i:i}}
+if(out&&!FOC){t.hidden=true;redraw();return}HOV=out?null:i;MY=y;t.innerHTML=FOC?(FOC.type==="next"?nextTeks(B,FOC.i):FOC.type==="krit"?kritTeks(B,FOC.i,FOC.d):FOC.type==="empat"?(/^(BELI|JUAL)/.test((label4(B,FOC.i)||{}).t)?kritTeks(B,FOC.i,label4(B,FOC.i).d)+"<hr>":"")+empatTeks(B,FOC.i):FOC.type==="mekar"?(mekarSah(B,FOC.m)?mekarTeks(B,FOC.m):kritTeks(B,FOC.m.q,FOC.m.d)):FOC.type==="ma"?maTeks(B,FOC.i):FOC.type==="picu"?picuTeks():FOC.type==="gejala"?gejalaTeks(B):fokusTeks(B,FOC.type)):explain(B,C,i);t.hidden=false;redraw();const w=t.offsetWidth,h=t.offsetHeight;
 let left=e.clientX+(e.clientX>innerWidth/2?-w-16:16),top=e.pointerType==="touch"?e.clientY+40:e.clientY-h/2;
 /* saat menyorot, kotak diletakkan di sisi kiri agar candle terakhir dan panah tidak tertutup */
 if(FOC){left=r.left+8;top=innerWidth<700?(r.bottom+h<innerHeight?r.bottom+6:r.top-h-6):(e.clientX<left+w+12&&e.clientY<r.top+h+12?innerHeight-h-6:r.top+8)}
